@@ -8,14 +8,14 @@
     <body>
         <div class="header">
             <div class="maintitle">Ultrasonic Parametric Speaker</div> <!--Change to image when finish drawing-->
-            <div class="lowertext">+ Headtracking</div>
+            <div class="lowertext">+ Head Tracking</div>
 
             <div class="middle-links">
                 <ul>
-                    <li>Run</li>
-                    <li>How it works</li>
-                    <li>FAQ</li>
-                    <li>Github</li>
+                    <li><a href="#Run">Run</a></li>
+                    <li><a href="#Works">How it works</a></li>
+                    <li><a href="#FAQ">FAQ</a></li>
+                    <li><a href="#opensource">GitHub</a></li>
                 </ul>
             </div>
 
@@ -23,14 +23,156 @@
         </div>
 
         <div class="vertical">
-            <div class="sectionone">
-                 <div class="Trytext">Ultrasonic Parametric Speaker™ + Headtracking™</div>
-                 <div class="smalltext">Try out a parametric speaker with super duper directive audio!</div>
+            <div class="sectionone" id="Run">
+                 <div class="Trytext">Ultrasonic Parametric Speaker™ + Head Tracking™</div>
+                 <div class="smalltext">Try out a parametric speaker with super duper directional audio!</div>
                  <button class="trybutton2">Try Speaker</button>
-                 <div class="Ultrasmalltext">Made by Lucas Zheng · Last Updated November 10, 2026</div>
+                 <div class="Ultrasmalltext">Made by Name · Last Updated November 10, 2026</div>
             </div>
-        </div>
+
+            <div class="sectiontwo" id="Works">
+                <div class="lowertext">What is this <strong>Project?</strong></div>
+            <div class="normaltext">
+                This project explores an alternative approach to sound delivery
+                through ultrasonic technology. Using an array of 40 kHz ultrasonic
+                transducers, the parametric speaker is designed to produce highly
+                directional audio, allowing sound to be delivered toward a specific
+                listener while minimizing sound heard in the surrounding environment.
+            </div>
+
+            <div class="normaltext">
+                The project also incorporates real-time head tracking through
+                <strong>OpenCV</strong>, an open-source computer vision library
+                that detects and tracks the listener's position using a camera.
+                An <strong>Arduino-controlled pan-and-tilt mechanism</strong>,
+                constructed using custom-designed 3D-printed components,
+                automatically adjusts the speaker's orientation as the listener moves.
+            </div>
+
+            <div class="normaltext">
+                By combining electronics, acoustics, computer vision, 3D modeling,
+                and web development, this project explores the potential of
+                personalized audio and its applications in virtual reality,
+                assistive technology, and shared environments.
+            </div>
+
+            </div>
+
+            <div class="sectionthree" id="opensource">
+                <div class="lowertext">Build Your Own!</div>
+                <div class="normaltext">
+                    Interested in exploring the technology behind this project?
+                    The project's source code, 3D models, circuit designs,
+                    and documentation are available on GitHub.
+                </div>
+                <div class="normaltext">
+                    This project is open source, encouraging others to explore,
+                    learn from, and contribute to its development. As an experimental
+                    prototype, some designs may contain limitations and require
+                    further refinement.
+                </div>
+                <button class="largebutton">View on GitHub <!--Insert logo here as well--> </button>
+            </div>
             
+
+            <div class="sectionfour" id="FAQ">
+                <div class="lowertext">Frequently Asked <strong>Questions</strong></div>
+
+                <div class="normaltext">
+                    Everything you might want to know about the project.
+                </div>
+
+                <div class="faq-container">
+
+                    <details class="faq-item">
+                        <summary>What is a parametric speaker?</summary>
+                        <p>
+                            A parametric speaker uses ultrasonic sound waves to produce
+                            highly directional audible sound, unlike conventional speakers
+                            that spread sound over a wider area.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How does ultrasonic sound become audible?</summary>
+                        <p>
+                            Although 40 kHz ultrasound is above the typical human hearing
+                            range, nonlinear interactions in the air allow modulated
+                            ultrasonic waves to produce audible sound. This phenomenon
+                            is known as self-demodulation.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Can other people hear the audio?</summary>
+                        <p>
+                            Yes. Although the speaker is designed to concentrate sound
+                            in a specific direction, reflections and sound leakage can
+                            allow people outside the intended listening area to hear it.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How does the head tracking work?</summary>
+                        <p>
+                            OpenCV processes footage from a camera to detect the listener's
+                            position. This information is communicated to an Arduino,
+                            which controls a pan-and-tilt mechanism to adjust the
+                            orientation of the speaker.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Why does the audio sound distorted?</summary>
+                        <p>
+                            As an experimental prototype, the speaker has several
+                            limitations involving audio modulation, transducer bandwidth,
+                            and nonlinear acoustic effects. These factors can contribute
+                            to distortion and reduced audio clarity.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Is ultrasonic sound safe?</summary>
+                        <p>
+                            Ultrasound is not necessarily safe simply because it is
+                            inaudible. Exposure depends on sound pressure, frequency,
+                            and duration. This experimental prototype has not been
+                            certified for listening safety.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>What are the potential applications?</summary>
+                        <p>
+                            Directional audio technology has potential applications in
+                            virtual reality, interactive exhibits, assistive technology,
+                            and personalized audio within shared environments.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Is this project open source?</summary>
+                        <p>
+                            Yes! Project files and documentation are intended to be
+                            available through the GitHub repository for educational
+                            and research purposes.
+                        </p>
+                    </details>
+
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="smalltext">Made by Name</div>
+                <div class="right-links">
+                <ul>
+                    <li>About</li>
+                    <li>GitHub</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            </div>
         </div>
     </body>
 </html>
