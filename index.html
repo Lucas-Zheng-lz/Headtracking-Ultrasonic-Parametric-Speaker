@@ -2,13 +2,16 @@
 <html lang = "en">
     <head>
         <meta charset="UTF-8">
-        <link rel="stylesheet" href="styles.css"/>
+        <link rel="stylesheet" href="./styles.css"/>
         <title>Ultrasonic Project</title>
     </head>
     <body>
         <div class="header">
-            <div class="maintitle">Ultrasonic Parametric Speaker</div> <!--Change to image when finish drawing-->
-            <div class="lowertext">+ Head Tracking</div>
+            <a href="./index.html" class="brand">
+                <img class="logo"
+                    src="./assets/logo.png"
+                    alt="Ultrasonic Parametric Speaker + Head Tracking">
+            </a>
 
             <div class="middle-links">
                 <ul>
@@ -19,43 +22,72 @@
                 </ul>
             </div>
 
-            <button class="trybutton">Try Now</button>
+            <a class="trybutton" href="#Run">Try Now</a>
         </div>
 
         <div class="vertical">
             <div class="sectionone" id="Run">
-                 <div class="Trytext">Ultrasonic Parametric Speaker™ + Head Tracking™</div>
+                 <div class="Trytext">Ultrasonic Parametric Speaker™</div>
+                 <div class="Trytextunder">+ Head Tracking™</div>
                  <div class="smalltext">Try out a parametric speaker with super duper directional audio!</div>
-                 <button class="trybutton2">Try Speaker</button>
-                 <div class="Ultrasmalltext">Made by Name · Last Updated November 10, 2026</div>
+                 <a class="trybutton2" href="./run.html">Try Speaker</a>
+                 <div class="Ultrasmalltext">Made by Lucas Zheng · Last Updated December 1, 2026</div>
             </div>
 
             <div class="sectiontwo" id="Works">
                 <div class="lowertext">What is this <strong>Project?</strong></div>
-            <div class="normaltext">
-                This project explores an alternative approach to sound delivery
-                through ultrasonic technology. Using an array of 40 kHz ultrasonic
-                transducers, the parametric speaker is designed to produce highly
-                directional audio, allowing sound to be delivered toward a specific
-                listener while minimizing sound heard in the surrounding environment.
-            </div>
+                <div class="normaltext">
+                    This project explores an alternative approach to sound delivery
+                    through ultrasonic technology. Using an array of 40 kHz ultrasonic
+                    transducers, the parametric speaker is designed to produce highly
+                    directional audio, allowing sound to be delivered toward a specific
+                    listener while minimizing sound heard in the surrounding environment.
+                </div>
 
-            <div class="normaltext">
-                The project also incorporates real-time head tracking through
-                <strong>OpenCV</strong>, an open-source computer vision library
-                that detects and tracks the listener's position using a camera.
-                An <strong>Arduino-controlled pan-and-tilt mechanism</strong>,
-                constructed using custom-designed 3D-printed components,
-                automatically adjusts the speaker's orientation as the listener moves.
-            </div>
+                <div class="normaltext">
+                    The project also incorporates real-time head tracking through
+                    <strong>OpenCV</strong>, an open-source computer vision library
+                    that detects and tracks the listener's position using a camera.
+                    An <strong>Arduino-controlled pan-and-tilt mechanism</strong>,
+                    constructed using custom-designed 3D-printed components,
+                    automatically adjusts the speaker's orientation as the listener moves.
+                </div>
 
-            <div class="normaltext">
-                By combining electronics, acoustics, computer vision, 3D modeling,
-                and web development, this project explores the potential of
-                personalized audio and its applications in virtual reality,
-                assistive technology, and shared environments.
-            </div>
+                <div class="normaltext">
+                    By combining electronics, acoustics, computer vision, 3D modeling,
+                    and web development, this project explores the potential of
+                    personalized audio and its applications in virtual reality,
+                    assistive technology, and shared environments.
+                </div>
+                <div class="tech-cards">
+                    
+                    <div class="normaltext">The Process</div>
 
+                    <article class="tech-card">
+                        <div class="tag">01 / Modulation</div>
+                        <h3>Ultrasound</h3>
+                        <p class="smalltext">
+                            555 Timer Generated 40kHz Wave
+                        </p>
+                    </article>
+
+                    <article class="tech-card">
+                        <div class="tag">02 / Vision</div>
+                        <h3>OpenCV</h3>
+                        <p class="smalltext">
+                            Computer vision and face-position detection.
+                        </p>
+                    </article>
+
+                    <article class="tech-card">
+                        <div class="tag">03 / Engineering</div>
+                        <h3>Arduino & CAD</h3>
+                        <p class="smalltext">
+                            Microcontroller programming and custom mechanical design.
+                        </p>
+                    </article>
+
+                </div>
             </div>
 
             <div class="sectionthree" id="opensource">
@@ -71,7 +103,7 @@
                     prototype, some designs may contain limitations and require
                     further refinement.
                 </div>
-                <button class="largebutton">View on GitHub <!--Insert logo here as well--> </button>
+                <a class="largebutton" href="https://github.com/Lucas-Zheng-lz/Headtracking-Ultrasonic-Parametric-Speaker">View on GitHub <!--Insert logo here as well--> </a>
             </div>
             
 
@@ -164,12 +196,12 @@
             </div>
 
             <div class="footer">
-                <div class="smalltext">Made by Name</div>
+                <div class="smalltext">Made by Lucas Zheng</div>
                 <div class="right-links">
                 <ul>
-                    <li>About</li>
-                    <li>GitHub</li>
-                    <li>Contact</li>
+                    <li><a href="#Works">About</a></li>
+                    <li><a href="https://github.com/Lucas-Zheng-lz/Headtracking-Ultrasonic-Parametric-Speaker">GitHub</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
                 </ul>
             </div>
             </div>
